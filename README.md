@@ -23,7 +23,7 @@ The raw file is not included here because it is very large. To run the notebook,
 - Final file: 1,607 rows x 15 columns (12 kept columns + has_salary, listed_date, role_category)
 
 ## Files
-- `job-postings-etl.ipynb`: the notebook
+- `Job-postings-etl.ipynb`: the notebook
 - `data_roles_clean.csv`: the clean output
 
 ## Limits

@@ -1,6 +1,6 @@
 # Job Postings ETL (Python + pandas)
 
-A small beginner ETL project. It reads LinkedIn job postings, cleans the data-related roles, and saves a checked clean file.
+A small ETL project. It reads LinkedIn job postings, cleans the data-related roles, and saves a checked clean file.
 
 ## What this project does
 - Extract: reads 123,849 LinkedIn job postings (31 columns)
@@ -41,4 +41,4 @@ The raw file is not included here because it is very large. To run the notebook,
 - Extract skills from the job descriptions
 - Wrap the steps in functions (extract, transform, load)
 
-This is a beginner practice project, not a production pipeline.
+This is a practice project, not a production pipeline.
